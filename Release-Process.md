@@ -12,8 +12,8 @@ To release a new version of Terminal Velocity:
 
 4. Push the latest commits and tags to github:
 
-        git push --tags
         git push
+        git push --tags
 
 5. Build the release and upload it to pypi:
 
