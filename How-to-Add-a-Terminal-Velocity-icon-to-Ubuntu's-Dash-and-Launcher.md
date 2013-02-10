@@ -16,3 +16,5 @@ Categories=Internet;
 ```
 
 Now if you open the dash and search for terminal velocity, you should see an icon that launches it. You can drag this icon to the launcher like any other dash icon.
+
+TOOD: This seems a bit broken, if you click on the icon while there's already a Terminal Velocity window open, nothing happens.
