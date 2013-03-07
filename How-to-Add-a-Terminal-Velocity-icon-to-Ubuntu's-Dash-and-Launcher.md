@@ -1,4 +1,4 @@
-Thanks to Chris Johnston for this top:
+Thanks to Chris Johnston for this tip:
 
 To add a Terminal Velocity icon to Ubuntu's dash and launcher, create a file at `.local/share/applications/terminalvelocity.desktop` with these contents:
 
