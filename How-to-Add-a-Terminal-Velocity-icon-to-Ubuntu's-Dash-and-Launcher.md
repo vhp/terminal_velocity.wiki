@@ -24,3 +24,7 @@ Now if you open the dash and search for terminal velocity, you should see an ico
 You can drag this icon to the launcher like any other dash icon:
 
 ![Terminal Velocity Unity Launcher icon](http://seanh.github.com/terminal_velocity/scrot6.png)
+
+When launched this way, Terminal Velocity will also have its own icon in the application switcher:
+
+![Terminal Velocity Unity switcher icon](http://seanh.github.com/terminal_velocity/scrot7.png)
