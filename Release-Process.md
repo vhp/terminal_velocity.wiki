@@ -1,4 +1,8 @@
-# This is a deprecated release process. See process in README.md in main repository. 
+## This is a deprecated release process. See process in README.md in main repository. 
+
+
+***
+
 
 To release a new version of Terminal Velocity:
 
