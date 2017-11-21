@@ -1,3 +1,5 @@
+# This is a deprecated release process. See process in README.md in main repository. 
+
 To release a new version of Terminal Velocity:
 
 1. Update the version number in `setup.py` and commit the change. For the version numbering scheme see [PEP 386](http://www.python.org/dev/peps/pep-0386/).
